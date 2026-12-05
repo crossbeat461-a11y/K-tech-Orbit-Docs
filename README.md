@@ -67,7 +67,7 @@ OrbitTab is a smart tab management extension designed to drastically reduce brow
 ---
 
 ## 👤 Author
-**K-Tech Studio**
-[Portfolio](https://k-tech-lab.vercel.app/)
+**K-Tech Lab**
+[Portfolio](https://k-techlab.com/)
 
-&copy; 2026 K-Tech Studio. Stay curious.
+&copy; 2026 K-Tech Lab. Stay curious.
